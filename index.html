@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>강수린 포트폴리오</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+        
+        nav {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 20px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #667eea;
+        }
+        
+        section {
+            padding: 60px 20px; // 간격 조정
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+        
+        .hero h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+        
+        .hero p {
+            font-size: 1.5em;
+            margin-bottom: 30px;
+        }
+        
+        .hero .avatar {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background: white;
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3em;
+        }
+        
+        .section-title {
+            text-align: left;
+            font-size: 1.5em;
+            margin-bottom: 50px;
+            color: white;
+        }
+        
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .card h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+        
+        .card p {
+            color: #666;
+            line-height: 1.6;
+        }
+        
+        .skill-tag {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            margin: 5px;
+            font-size: 0.9em;
+        }
+        
+        .contact-info {
+            text-align: center;
+            color: white;
+        }
+        
+        .contact-info p {
+            margin: 15px 0;
+            font-size: 1.2em;
+        }
+        
+        .contact-info a {
+            color: white;
+            text-decoration: underline;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: white;
+            background: rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#home">홈</a></li>
+            <li><a href="#about">소개</a></li>
+            <li><a href="#skills">스킬</a></li>
+            <li><a href="#projects">프로젝트</a></li>
+            <li><a href="#contact">연락처</a></li>
+        </ul>
+    </nav>
+    
+    <section id="home" class="hero">
+        <div class="avatar">👨‍💻</div>
+        <h1>안녕하세요!</h1>
+        <p>개발자 포트폴리오에 오신 것을 환영합니다</p>
+    </section>
+    
+    <section id="about">
+        <h2 class="section-title">자기소개</h2>
+        <div class="card">
+            <p>성장할 사람에게 집중하여 그에 맞는 교육을 설계하고, 그 결과가 OOO의 성과로 연결되는 전 과정을 함께 만들어가고 싶습니다.<br>
+암웨이에서 웨비나 커리큘럼을 재설계할 때, 재신청률 70%라는 데이터를 보고 "참여율이 높다"고 넘기지 않았습니다. 같은 사람이 반복해서 오는데 사업에 적용이 안 된다면, 그건 교육이 아니라 소비입니다. 사업 사이클 3단계로 커리큘럼을 재편하고, 회차마다 현장에서 즉시 쓸 수 있는 워크시트를 개발해 배움이 실제 행동으로 이어지는 구조를 만들었습니다.
+VIP 쇼케이스에서는 VOC를 직접 수집해 "보는 교육"을 "체험하는 교육"으로 바꿨습니다. 만족도 4.9점과 신제품 구매 전환율 130%는 그 구조가 맞았다는 증거였습니다. 저는 교육의 효과를 설문 하나로 마무리하지 않고, 비즈니스 지표로 증명하는 방식으로 일합니다.
+꼼꼼함은 숫자에서 나옵니다. DB증권에서 3년치 교육 데이터 1,000건을 분석하다 아무도 몰랐던 LMS 오류를 발견했고, 그게 IT 부서 개선으로 이어졌습니다. 아모레퍼시픽에서는 반복 업무를 직접 파이썬으로 자동화해 월 90분짜리 작업을 10분으로 줄였습니다. 
+시키는 일만 한 게 아니라, 더 잘할 수 있는 방법을 먼저 찾아서 실행했습니다. 주어진 업무에만 국한하여 문제를 바라보지 않고 넓은 범위로 문제를 바라보며 OOO 구성원의 성장과 배움을 위해 실무 중심의 교육을 설계하겠습니다</p>
+        </div>
+    </section>
+    
+    <section id="skills">
+        <h2 class="section-title">스킬</h2>
+        <div class="card">
+            <h3>기술 스택</h3>
+            <div>
+                <span class="skill-tag">HTML</span>
+                <span class="skill-tag">CSS</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">React</span>
+                <span class="skill-tag">Node.js</span>
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">Git</span>
+            </div>
+        </div>
+    </section>
+    
+    <section id="projects">
+        <h2 class="section-title">프로젝트</h2>
+        <div class="card-container">
+            <a href="project1.html" class="card" style="text-decoration: none; color: inherit;">
+                <h3>프로젝트 1</h3>
+                <p>웹 애플리케이션 개발 프로젝트입니다. 사용자 경험을 최우선으로 고려하여 설계했습니다.</p>
+            </a>
+            <a href="project2.html" class="card" style="text-decoration: none; color: inherit;">
+                <h3>프로젝트 2</h3>
+                <p>모바일 앱 개발 프로젝트입니다. 반응형 디자인으로 다양한 기기에서 최적의 경험을 제공합니다.</p>
+            </a>
+            <a href="project3.html" class="card" style="text-decoration: none; color: inherit;">
+                <h3>프로젝트 3</h3>
+                <p>데이터 분석 프로젝트입니다. 대규모 데이터를 처리하고 유용한 인사이트를 도출했습니다.</p>
+            </a>
+        </div>
+    </section>
+    
+    <section id="contact">
+        <h2 class="section-title">연락처</h2>
+        <div class="contact-info">
+            <p>📧 이메일: example@email.com</p>
+            <p>📱 전화: 010-1234-5678</p>
+        </div>
+    </section>
+    
+    <footer>
+        <p>© 2026 포트폴리오. All rights reserved.</p>
+    </footer>
+</body>
+</html>
